@@ -1,0 +1,5 @@
+1|2|1|0|0|Hey Alice, how are you doing today?|not_answered_yet
+2|1|2|1|1|What is your favorite programming language?|I really like C++ and modern C++20 features!
+3|1|3|0|1|Do you like playing video games?|Yes, I play a lot of Valorant and CS2!
+6|1|2|1|1|This is a secret anonymous question, do you like pizza?|Yes I love pizza especially Margherita!
+7|3|2|0|0|Bob, when will you upload the new video?|not_answered_yet
